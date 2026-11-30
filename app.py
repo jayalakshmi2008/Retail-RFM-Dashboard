@@ -20,7 +20,6 @@ st.set_page_config(
     layout="wide"
 )
 
-
 # STEP 3: DASHBOARD TITLE
 
 st.title("🛒 Retail Market Basket & Customer RFM Dashboard")

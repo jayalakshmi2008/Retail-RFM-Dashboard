@@ -82,7 +82,7 @@ Developed a Streamlit dashboard to display customer segments, sales insights, pr
 ### Step 1: Clone the Repository
 
 ```bash
-git clone 
+git clone https://github.com/jayalakshmi2008/Retail-RFM-Dashboard/tree/main
 ```
 
 ### Step 2: Open the Project Folder
